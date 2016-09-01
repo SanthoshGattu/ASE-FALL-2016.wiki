@@ -7,7 +7,7 @@ A user can create an account and add friends using their mobile number or email 
 
 I have created 6 classes with respective relations between them.
 
-![UML Class diagram for Chat Application](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/ChatApplication.png)
+![UML Class diagram for Chat Application](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/ChatApplication.png)
 
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
