@@ -14,25 +14,25 @@ I have created 6 classes with respective relations between them.
 
 I have created 3 milestones. Below is the screen shot
 
-![3 milestones](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/Milestones.png)
+![3 milestones](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/Milestones.png)
 
 Under each milestone I have created 5 issues. Below is the screen shot of board
 
-![Board](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/Board.png)
+![Board](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/Board.png)
 
 Analytics graphs
 
 For Milestone 1
 
-![Analytic graph - Milestone1](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/Analytic%20graph%20-%20Milestone-1.png)
+![Analytic graph - Milestone1](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/Analytic%20graph%20-%20Milestone-1.png)
 
 Milestone 2
 
-![Analytic graph - milestone 2](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/Analytic%20graph%20-%20Milestone-2.png)
+![Analytic graph - milestone 2](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/Analytic%20graph%20-%20Milestone-2.png)
 
 Milestone 3
 
-![Analytic graph for Milestone-3](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Documentation/Lab1/Analytic%20graph%20-%20Milestone-3.png)
+![Analytic graph for Milestone-3](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab1/Documentation/Analytic%20graph%20-%20Milestone-3.png)
 
 
 
