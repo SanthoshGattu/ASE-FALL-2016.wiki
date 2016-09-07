@@ -1,1 +1,1 @@
-![wireframe login![web app login](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/web%20app%20login.PNG)](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wirefrme%20login.png)
+![](https://github.c![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wireframe%20registration.png)om/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wirefrme%20login.png)
