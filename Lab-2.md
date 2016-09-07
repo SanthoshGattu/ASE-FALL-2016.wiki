@@ -1,1 +1,1 @@
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wireframe%20home.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wireframe%20registration.png)
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wirefrme%20login.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wireframe%20home.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab2/Documentation/wireframe%20registration.png)
