@@ -1,4 +1,4 @@
-I have made an Android app which gives rhyming words based on the word entered in the text field. App has two pages, one is login page and home page. Iogin page contains Username and password text entry fields and one login button. On successful login user is redirected to home page. IF the user enters invalid login credentials then login will be unsuccessful and the app responds those credentials as invalid.
+I have made an Android app 'RhymeME' which gives rhyming words based on the word entered in the text field. App has two pages, one is login page and home page. Iogin page contains Username and password text entry fields and one login button. On successful login user is redirected to home page. IF the user enters invalid login credentials then login will be unsuccessful and the app responds those credentials as invalid.
 Upon successful login, home page is displayed which contains one text entry field and one button. User can enter any word and upon clicking the ‘Get rhyming words’ button, the app displays all the rhyming words of the word entered.
 
 Sign in page with user name password fields and one login button.	
