@@ -6,11 +6,11 @@ Below is the login page which has two buttons, Login and Register. If user is al
 
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20login.png)
 
-Registration Page
+Registration Page:
 Below is the Registration page which has many text entry fields. If user is new and wants to register with the application, he/she can fill the necessary details and can register.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20Web%20Registration.png)
 
-Home Page
+Home Page:
 Below is the home page which is a mashup of two API’s. By using this user can convert the weight from pounds to Kgs and also can view the result in other language.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20home%201.png)
 
