@@ -7,7 +7,7 @@ Below is the login page which has two buttons, Login and Register. If user is al
 
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20login.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20Web%20Registration.png)
-
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20home%201.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20home%202.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20webb%20home3.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20Mobile%20Login.png)
