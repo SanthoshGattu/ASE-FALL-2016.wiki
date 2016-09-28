@@ -18,11 +18,11 @@ Below is the home page which is a mashup of two API’s. By using this user can 
 
 Mobile screenshots:
 
-Login Page
+
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20Mobile%20Login.png)
-Registration Page
+
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20mobile%20Registration.png)
-Home Page
+
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20mobile%20home1.png)
 
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20mobile%20home%202.png)
