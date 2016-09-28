@@ -13,19 +13,15 @@ Below is the Registration page which has many text entry fields. If user is new 
 Home Page:
 Below is the home page which is a mashup of two API’s. By using this user can convert the weight from pounds to Kgs and also can view the result in other language.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20home%201.png)
-
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20web%20home%202.png)
-
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20webb%20home3.png)
 
 Mobile screenshots:
 
 Login Page
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20Mobile%20Login.png)
-
 Registration Page
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20mobile%20Registration.png)
-
 Home Page
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab5/Documentation/Ionic%20mobile%20home1.png)
 
