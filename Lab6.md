@@ -1,1 +1,1 @@
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Error.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Open%20using%20Camera.png)
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Error.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Error.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Open%20using%20Camera.png)
