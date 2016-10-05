@@ -6,7 +6,7 @@ Sign up page
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Page.png)
 
 User enters details
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Error.png)
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/User%20enters%20details.png)
 
 User clicks on Sign up button without entering all details, error pops up
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Sign%20up%20Error.png)
