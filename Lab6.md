@@ -1,0 +1,1 @@
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Open%20using%20Camera.png)
