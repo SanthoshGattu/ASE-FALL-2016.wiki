@@ -1,4 +1,4 @@
-I have made an Android app ‘ImHere’ which consists of a sign up page with basic details Full name, Email ID, User name, Password. By using ‘select Image’ button user can take picture using camera and after the user clicks on Sign up button he/she will be redirected to maps page which displays his/her image with current location will be displayed.
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Maps%20with%20Image.png)I have made an Android app ‘ImHere’ which consists of a sign up page with basic details Full name, Email ID, User name, Password. By using ‘select Image’ button user can take picture using camera and after the user clicks on Sign up button he/she will be redirected to maps page which displays his/her image with current location will be displayed.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab6/Documentation/Camera%20pic.png)
 Below are the screen shots of “ImHere” app:
 
