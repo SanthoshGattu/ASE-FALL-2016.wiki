@@ -10,16 +10,11 @@ Registration Page
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20Web%20Registration.png)
 
 Home Page
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20web%20home%201.png)
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20web%20home%202.png)
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20webb%20home3.png)
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20web%20home%201.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20web%20home%202.png)![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20webb%20home3.png)
 
 Mobile Application screen shots
-Login page
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20Mobile%20Login.png)
-
-Registration Page
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20mobile%20Registration.png)
+Login page ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20Mobile%20Login.png)
+Registration Page![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/Ionic%20mobile%20Registration.png)
 
 Home Page - Inapp browser                                        
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab7/Documentation/moile%20home1.png)
