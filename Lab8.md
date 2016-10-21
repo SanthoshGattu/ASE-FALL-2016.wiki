@@ -1,5 +1,7 @@
- CS551 Advanced Software Engineering 
+CS551 Advanced Software Engineering 
+
 LAB ASSIGNMENT #8
+
 For this assignment I have created web services using Jersey/ JAX RX
 The 2 web services created are calculating area and perimeter of square.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab8/Documentation/mashup.png)
