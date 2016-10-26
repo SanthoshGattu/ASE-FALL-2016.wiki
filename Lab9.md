@@ -1,6 +1,6 @@
-The main aim of this tutorial is to create a Private REST service that is Mashup of at least two public REST services and the private web service is used in Web Application.
+The main aim of this assignment is to create a Private REST service that is Mashup of at least two public REST services and the private web service is used in Web Application.
 
-APIs used : Google map API for getting the zipcode based on given location and IBM Watson services API for text to speech conversion.
+APIs used : Google map API for getting the zip code based on given location and IBM Watson services API for text to speech conversion.
 
 Application is a mashup of 2 public REST services, it consists of a login page and home page. When user successfully logs in the home page will be displayed. By using this application user can find the location's zip code and also can hear the zip code multiple times.
 
