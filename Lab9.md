@@ -11,4 +11,4 @@ Home page with one text field and 2 buttons. User can enter any location to find
 We need to enter our desired location for which we want to find the zipcode in the text field and by clicking on ‘Get zipcode’ button the application will display the respective location’s zipcode.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab9/Documentation/zip%20code%20output.png)
 After getting the desired location’s zipcode, if clicked on Tell Zipcode, application will read the zipcode text like in this example it will read as “Your location Zipcode is 64112’ 
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab9/Documentation/zip%20code%20voice%20over.png)
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab9/Documentation/zip%20code%20voice.png)
