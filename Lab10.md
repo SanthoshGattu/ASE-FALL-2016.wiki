@@ -63,8 +63,6 @@ homepage of our application
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/login%20success.png)
 
 Home page of our application
-![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/home%20page.png)
-
 Below is the Mashup ‘ZipCode Teller’ application of Zipcode with text to speech combination. Web page has a text field to enter the location for which Zipcode is to be founded and two buttons, one to display the zipcode and another button to read the result zipcode. For this mashup I have used google map API for getting the zipcode based on given location and IBM Watson services API for text to speech conversion. 
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/home%20page.png)
 
@@ -72,7 +70,7 @@ We need to enter our desired location for which we want to find the zipcode in t
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/home%20page%20output1.png)
 
 After getting the desired location’s zipcode, if clicked on Tell my Zipcode, application will read the zipcode text like in this example it will read as “Your location Zipcode is 64110’ 
-https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/home%20page%20output2.png
+![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/home%20page%20output2.png)
 
 The user can update the password by clicking “Update your password” in the login screen.
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/REST%20MongoDB/login%20page.png)
