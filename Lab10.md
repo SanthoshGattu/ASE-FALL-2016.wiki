@@ -2,9 +2,12 @@ ASE Assignment 10
 
 Deployed the application in AWS
 URL: http://aseassignment10.jydx3rp3m6.us-west-2.elasticbeanstalk.com/ 
+
 Below are the screenshots of deployement
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/AWS/Quick%20start.png)
+
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/AWS/Create%20app1.png)
+
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/AWS/create%20app2.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/AWS/create%20environment.png)
 ![](https://github.com/santhoshgattu/ASE-FALL-2016/blob/master/Lab10/Documentation/AWS/environment%20created.png)
